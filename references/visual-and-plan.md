@@ -1,0 +1,43 @@
+# Visual Direction, Selection, and Anti-Slop Floor
+
+Read this file in **Stage 1** before writing any UI code.
+
+## 1. Decision and Selection Rules (QFD & Pugh)
+
+- **Set criteria before scoring:** Define evaluation criteria, weights, and pass thresholds before you compare layout or flow options.
+- **Compare 2 or 3 real options:** Include keeping or refining the existing pattern as a baseline when applicable. Never pick the first idea and backfill a rationale.
+- **Sensitivity check:** If the top two options are within 10%, or if nudging weights by ±10% flips the winner, pick the lower-risk option.
+- **Reversibility tie-breaker:** When two architectures or UI patterns are close, pick the one that is easier to change later.
+
+## 2. Design Language Principles
+
+- **90/10 color ratio:** Build on neutral surfaces and strong text contrast. Reserve the accent color for primary actions, active states, and focus rings. Use semantic colors (red, amber, green) only for real status.
+- **Tonal surfaces over boxed borders:** Use subtle background steps (`base` -> `surface` -> `elevated`) instead of wrapping every group in a bordered card. Reserve shadows for floating layers such as menus, popovers, and modals.
+- **Hierarchy through type and contrast:** Use size, weight, and muted secondary text to show structure instead of extra badges, eyebrows, or divider lines.
+- **Mode-matched density:**
+  - **Marketing and reading:** Generous whitespace, 1 or 2 focal points per screen, body lines under 80 characters, hero headline + one-sentence value prop + primary CTA visible at `1280×800`.
+  - **App UI and dashboards:** Compact, aligned rows, `tabular-nums`, keyboard shortcuts (`Esc` to close), inline edits over modal hops.
+- **Real product artifacts:** On product and landing pages, show actual UI, live previews, or real examples instead of abstract gradient blobs or decorative illustrations.
+
+## 3. AI-Convergence Traps to Critique Against
+
+Before coding, check your Design Plan against these common AI defaults. Unless the user's brief explicitly asks for one, reject it and choose a direction grounded in the subject:
+
+1. **Warm cream (`#F4F1EA`) + high-contrast serif + terracotta/clay (`#D97757`)** as a default "editorial" look.
+2. **Near-black (`#0B0B0B`, `#111`) + single acid-green or vermilion accent** as a default "developer" look.
+3. **SaaS-card grid:** Content chopped into identical rounded cards with identical soft shadows (`rgba(0,0,0,.1)`) and gradient washes.
+4. **Template chrome:**
+   - Eyebrow labels above headings (banned unless the content explicitly needs a category or status tag).
+   - Middle-dot meta strings (`A · B · C`), decorative status dots, or `→` glued to links/buttons.
+   - Single italic or recolored word inside a roman headline.
+   - Numbered markers (`01 / 02 / 03`) on content that is not an actual sequence.
+   - Purple-to-blue gradients, cards inside cards, emojis as UI icons, or hand-drawn browser window chrome.
+   - Invented metrics, testimonials, logo walls, or case-study counts.
+
+## 4. Layout and Overflow Floor
+
+- Declare all colors and fonts as tokens at `:root` (or in the theme block).
+- Set `overflow-x: clip` (not `hidden` or `100vw`) on `html` and `body`.
+- Use `minmax(0, 1fr)` on image-bearing grid tracks.
+- Set `overflow-wrap: break-word; min-width: 0` on display headings.
+- Cap and center wide containers so gutters grow on large screens while measure stays readable.
