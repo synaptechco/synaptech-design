@@ -24,9 +24,9 @@ Read [references/visual-and-plan.md](references/visual-and-plan.md) before start
 
 1. **Read project context:** Check `DESIGN.md`, `PRODUCT.md`, `engineering/state.md`, and existing theme tokens. Match the existing styling stack (Tailwind, CSS variables, CSS-in-JS, or plain CSS). Never add a second styling system.
 2. **Define the target:** State the user's primary goal, constraints, and exit criteria. Look up facts in the codebase yourself; ask the user only for preferences or decisions, and include your recommendation. Tag inferred details as `ASSUMPTION`.
-3. **Compare 2 or 3 real options:** Set criteria before scoring. Use the ±10% sensitivity check and reversibility tie-breaker for big layout or flow choices. Ask the user before locking a direction when taste matters.
+3. **Compare 2 or 3 real options:** Set criteria before scoring. Use the ±10% sensitivity check and reversibility tie-breaker for big layout or flow choices. When extending an existing themed app, keep its incumbent tokens without asking; on new apps or redesigns, pitch 2–3 distinct visual/mood directions with one clear recommendation so the user can lock a direction in one reply.
 4. **Write a compact Design Plan:**
-   - **Color:** 4 to 6 named hex tokens (90% neutral surfaces, 10% accent).
+   - **Color:** 4 to 6 named hex tokens (60-30-10 rule by default: 60% primary canvas/surface, 30% secondary surface or rail/well, 10% accent; 90/10 ultra-neutral remains an option when minimal restraint fits).
    - **Type:** Font families, scale, and roles.
    - **Layout:** One-sentence concept, ASCII wireframe, alignment, and density mode (spacious for marketing/reading; compact and keyboard-fast for app UI).
    - **What makes it distinct:** The single bold choice; keep everything else quiet.

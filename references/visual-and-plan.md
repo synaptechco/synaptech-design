@@ -11,13 +11,13 @@ Read this file in **Stage 1** before writing any UI code.
 
 ## 2. Design Language Principles
 
-- **90/10 color ratio:** Build on neutral surfaces and strong text contrast. Reserve the accent color for primary actions, active states, and focus rings. Use semantic colors (red, amber, green) only for real status.
-- **Tonal surfaces over boxed borders:** Use subtle background steps (`base` -> `surface` -> `elevated`) instead of wrapping every group in a bordered card. Reserve shadows for floating layers such as menus, popovers, and modals.
+- **60-30-10 color ratio (default):** Anchor 60% in the primary canvas/surface, 30% in a secondary surface or rail/well (allowing tinted rails, thematic warmth, or distinct surface color), and 10% in the accent for primary actions, active states, and focus rings. Keep strong text contrast throughout, and use semantic colors (red, amber, green) only for real status. (90/10 ultra-neutral remains an option when minimal restraint fits.)
+- **Tonal surfaces over boxed borders:** Step `canvas` -> `well/rail` -> `surface` using subtle hue-tinted neutrals (and deep tinted surfaces in dark mode, never `#000`/`#111`) instead of wrapping every group in a bordered card or flat gray. Lift cards with hairline-ring shadows (`0 1px 2px rgba(...), 0 0 0 1px rgba(...)`), reserve deeper shadows for floating layers, and style status/category pills as paired soft tints (`*-soft` fill + high-contrast ink).
 - **Hierarchy through type and contrast:** Use size, weight, and muted secondary text to show structure instead of extra badges, eyebrows, or divider lines.
 - **Mode-matched density:**
   - **Marketing and reading:** Generous whitespace, 1 or 2 focal points per screen, body lines under 80 characters, hero headline + one-sentence value prop + primary CTA visible at `1280×800`.
-  - **App UI and dashboards:** Compact, aligned rows, `tabular-nums`, keyboard shortcuts (`Esc` to close), inline edits over modal hops.
-- **Real product artifacts:** On product and landing pages, show actual UI, live previews, or real examples instead of abstract gradient blobs or decorative illustrations.
+  - **App UI and dashboards:** Compact, aligned rows, `tabular-nums`, keyboard shortcuts (`Esc` to close), inline edits over modal hops, and recessed-well segmented controls with an elevated active pill for view or mode switches.
+- **Real product artifacts:** On product and landing pages, show actual UI, live previews, or real examples instead of abstract gradient blobs or decorative illustrations. For theme, preset, or layout pickers, prefer live mini-UI previews rendered with real tokens over plain text lists or flat color circles.
 
 ## 3. AI-Convergence Traps to Critique Against
 
