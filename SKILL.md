@@ -50,7 +50,7 @@ Apply:
 
 Read [references/copy-and-humanizer.md](references/copy-and-humanizer.md) and review **every user-facing string** (headings, labels, buttons, empty states, errors, toasts) as a separate pass after building.
 
-- Apply `synaptech-writing`: active voice, present tense, ≤20 words per sentence, `must`/`can`/`will` modals, consistent action names (`Publish` -> `Published`), condition before instruction.
+- Apply `synaptech-writing`: minimal text (strictly what the user needs to act; zero internal, technical, or "how it works" implementation details), active voice, present tense, ≤20 words per sentence, `must`/`can`/`will` modals, consistent action names (`Publish` -> `Published`), condition before instruction.
 - Apply `humanizer`: strip *not-X-but-Y* contrasts, one-line closers, staged openers, forced triads, em-dash spam, inflated words, and decorative formatting.
 - Protect code, placeholders (`{count}`), and translation keys.
 
@@ -61,7 +61,7 @@ Read [references/copy-and-humanizer.md](references/copy-and-humanizer.md) and re
 Verify these non-negotiable items in your code before finishing:
 - [ ] All colors and fonts come from `:root` / theme tokens.
 - [ ] `overflow-x: clip` on `html` and `body`; `minmax(0, 1fr)` on image grid tracks; body measure `<80` characters.
-- [ ] No gratuitous eyebrows, no single italic/colored word inside a roman heading, no middle-dot meta strings, no `→` glued to links, no purple-to-blue gradients, no cards inside cards, no invented metrics/testimonials.
+- [ ] No gratuitous eyebrows, no single italic/colored word inside a roman heading, no middle-dot meta strings, no status dots inside pills, no dashed borders around drop zones, no `→` glued to links, no purple-to-blue gradients, no cards inside cards, no invented metrics/testimonials.
 - [ ] No `transition: all` or `will-change: all`; GPU-composited motion only (`transform`, `opacity`, `filter`); `scale(0.97)` on press.
 - [ ] Visible `:focus-visible` ring and `prefers-reduced-motion: reduce` support.
 - [ ] All 5 UI states handled.

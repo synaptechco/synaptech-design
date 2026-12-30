@@ -28,7 +28,7 @@ Before coding, check your Design Plan against these common AI defaults. Unless t
 3. **SaaS-card grid:** Content chopped into identical rounded cards with identical soft shadows (`rgba(0,0,0,.1)`) and gradient washes.
 4. **Template chrome:**
    - Eyebrow labels above headings (banned unless the content explicitly needs a category or status tag).
-   - Middle-dot meta strings (`A · B · C`), decorative status dots, or `→` glued to links/buttons.
+   - Middle-dot meta strings (`A · B · C`), status dots inside pills/badges, dashed borders around drop zones (use a tonal surface step or solid hairline instead), or `→` glued to links/buttons.
    - Single italic or recolored word inside a roman headline.
    - Numbered markers (`01 / 02 / 03`) on content that is not an actual sequence.
    - Purple-to-blue gradients, cards inside cards, emojis as UI icons, or hand-drawn browser window chrome.

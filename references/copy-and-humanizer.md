@@ -10,6 +10,7 @@ Read this file in **Stage 3** and run a dedicated pass over every user-facing st
 - **One word for one meaning:** Keep terms consistent everywhere. Choose simple words ("use", not "utilize"). Keep domain terms exact; define them once only if a newcomer needs it.
 - **Address the user as "you":** Use imperative verbs for actions ("Select the file", "Save changes" instead of "Submit"). Keep action names consistent from button to toast ("Publish" -> "Published").
 - **Condition before instruction:** Write "If the file is over 50 MB, split it."
+- **Minimal, user-only text:** Show only what the user strictly needs to understand or act. Never report internal, technical, or "how it works" implementation details (engines, pipelines, storage internals, or architecture notes) in the UI.
 - **Direct error and empty states:** Explain what happened and how to fix it in plain language. Never apologize or blame. Use empty states to invite the user to act.
 - **Rewrite safety:** Keep facts, numbers, requirement strength, placeholders (`{count}`), and translation keys intact. Never alter code, commands, identifiers, quotes, or legal text.
 
